@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of wooden furniture in a warm interior</title>
+  <desc id="desc">A dining table and chairs sit in a sunlit room with timber details and a leafy plant.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f0e5d1"/><stop offset="1" stop-color="#d8c6a9"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#b7804e"/><stop offset="1" stop-color="#805336"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#bd8856"/><stop offset="1" stop-color="#805332"/></linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v710H0z"/>
+  <path fill="#d0b998" d="M0 0h1200v34H0zM0 34h25v676H0z"/>
+  <path fill="#d5c3a5" d="M105 112h420v360H105z"/>
+  <path fill="#879b8a" d="M128 136h374v310H128z"/>
+  <path fill="#eed8ac" d="M128 136h170v310H128z"/>
+  <path fill="#b5bfaa" d="M298 136h204v310H298z"/>
+  <path stroke="#e9ddc9" stroke-width="15" d="M305 136v310M128 287h374"/>
+  <path fill="#c1986d" d="M682 138h300v245H682z"/>
+  <path fill="#e9d8bd" d="M700 156h264v209H700z"/>
+  <path fill="#7c5840" d="M720 332h224v20H720z"/>
+  <path fill="#b67d4d" d="M722 318h63v14h-63zM790 302h66v30h-66zM862 312h59v20h-59z"/>
+  <path fill="url(#floor)" d="M0 710h1200v290H0z"/>
+  <path stroke="#9e7049" stroke-width="5" opacity=".65" d="M0 783h1200M0 862h1200M0 944h1200M190 710l-80 290M430 710l-35 290M670 710l10 290M910 710l55 290"/>
+  <ellipse cx="648" cy="788" rx="340" ry="48" fill="#533b2a" opacity=".2"/>
+  <path fill="url(#wood)" d="M349 531h484l-42 51H390z"/>
+  <path fill="#795034" d="M409 580h31v210h-31zM744 580h31v210h-31z"/>
+  <path fill="#93623d" d="M440 598h18v172h-18zM727 598h18v172h-18z"/>
+  <g fill="#a87346" stroke="#67452f" stroke-width="9" stroke-linejoin="round">
+    <path d="M260 573h143v22l-18 17v117h-18V621l-31 16-33-16v108h-18V612l-25-17z"/>
+    <path d="M813 573h143v22l-18 17v117h-18V621l-31 16-33-16v108h-18V612l-25-17z"/>
+  </g>
+  <path fill="#6c8a67" d="M1002 589c-19-83-8-140 18-189 29 54 34 113 12 189z"/>
+  <path fill="#78946d" d="M1013 588c-66-58-82-107-79-151 51 24 83 75 93 147zM1022 585c21-89 55-131 94-153 3 65-30 118-80 165z"/>
+  <path fill="#a76641" d="M989 588h78l-12 98h-54z"/>
+  <path fill="#d5b68f" d="M0 709h1200v13H0z"/>
+</svg>

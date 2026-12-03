@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a collection of wooden furniture</title>
+  <desc id="desc">A bed, dining table with chairs, and storage cabinet are arranged in a calm studio.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eee6d8"/><stop offset="1" stop-color="#d9c9ae"/></linearGradient>
+    <linearGradient id="timber" x2="0" y2="1"><stop stop-color="#bd8957"/><stop offset="1" stop-color="#835735"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v1000H0z"/>
+  <path fill="#d4c2a3" d="M0 0h1200v28H0z"/>
+  <path fill="#faf4e9" d="M70 95h1060v700H70z"/>
+  <path fill="#eee3d1" d="M70 95h1060v26H70z"/>
+  <path fill="#af8058" d="M70 795h1060v205H70z"/>
+  <path stroke="#a57a55" stroke-width="5" opacity=".55" d="M70 865h1060M70 938h1060M230 795l-35 205M490 795l-10 205M750 795l17 205M1010 795l40 205"/>
+  <g>
+    <path fill="#845a3b" d="M106 566h300v22H106zM122 588h18v190h-18zM374 588h18v190h-18z"/>
+    <path fill="#c59b72" d="M110 504h288v62H110z"/>
+    <path fill="#f3e8d5" d="M129 465h116v74H129zM260 465h116v74H260z"/>
+    <path fill="#a8784d" d="M105 560h303v17H105z"/>
+  </g>
+  <g>
+    <path fill="url(#timber)" d="M493 432h329l-25 34H519z"/>
+    <path fill="#795235" d="M528 465h20v244h-20zM767 465h20v244h-20z"/>
+    <path fill="#a57449" stroke="#704a31" stroke-width="7" stroke-linejoin="round" d="M450 486h104v18l-13 12v107h-17V529l-22 13-22-13v94h-17V516l-13-12zM758 486h104v18l-13 12v107h-17V529l-22 13-22-13v94h-17V516l-13-12z"/>
+    <path fill="#d2a06c" d="M508 423h305l-17 19H493z"/>
+  </g>
+  <g>
+    <path fill="#9b6b43" d="M895 370h181v395H895z"/>
+    <path fill="#b78253" d="M914 390h143v167H914zM914 579h143v166H914z"/>
+    <path fill="#704a30" d="M978 398h13v147h-13zM978 587h13v147h-13z"/>
+    <circle cx="1020" cy="473" r="6" fill="#e5c193"/><circle cx="1020" cy="660" r="6" fill="#e5c193"/>
+  </g>
+  <path fill="#66816a" d="M102 405c-22-84-11-151 20-203 30 55 31 121 8 203z"/>
+  <path fill="#7d966f" d="M117 404c-69-49-91-98-95-143 55 18 92 66 108 139zM130 402c27-81 65-118 107-134-2 60-38 106-96 147z"/>
+  <path fill="#a76641" d="M91 403h80l-11 71h-57z"/>
+</svg>

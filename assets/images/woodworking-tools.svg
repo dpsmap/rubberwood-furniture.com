@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of woodworking tools and timber</title>
+  <desc id="desc">A workbench holds finished timber boards, a hand plane, and measuring tools.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e8dfd1"/><stop offset="1" stop-color="#c9b69a"/></linearGradient>
+    <linearGradient id="board" x2="0" y2="1"><stop stop-color="#c99560"/><stop offset="1" stop-color="#94633e"/></linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v1000H0z"/>
+  <path fill="#d4c2a5" d="M0 0h1200v30H0z"/>
+  <path fill="#9d7958" d="M74 144h1052v48H74z"/>
+  <path fill="#b6875d" d="M121 101h114v42H121zM257 86h148v57H257zM426 111h86v32h-86zM865 88h202v55H865z"/>
+  <path fill="#706b59" d="M147 145h14v155h-14zM298 143h14v180h-14zM463 143h14v127h-14zM902 142h14v173h-14zM1042 142h14v152h-14z"/>
+  <path fill="#a47750" d="M55 484h1090v65H55z"/>
+  <path fill="#c2915f" d="M84 449h1028v39H84z"/>
+  <path fill="#d4a674" d="M120 405h522v35H120zM148 363h544v31H148zM576 421h456v-36H576z"/>
+  <path fill="#f0dfc7" d="M0 563h1200v437H0z"/>
+  <path fill="#79563a" d="M108 548h986v31H108zM164 579h40v269h-40zM1000 579h40v269h-40z"/>
+  <path fill="#a97749" d="M210 643l117-47 76 41-117 51z"/>
+  <path fill="#855d3c" d="M286 688l24 2-36 145h-24zM386 640l21 8-38 183h-22z"/>
+  <path fill="#d5b181" d="M484 624h309v58H484z"/>
+  <path fill="#77563b" d="M526 682h26v154h-26zM727 682h26v154h-26z"/>
+  <path fill="#96704b" d="M503 610l35-39h203l36 39-23 27H526z"/>
+  <path fill="#6e5038" d="M549 595h166v18H549z"/>
+  <path fill="#d8c2a0" d="M811 646h171v25H811zM835 671h15v134h-15zM951 671h15v134h-15z"/>
+  <path stroke="#b48b60" stroke-width="6" opacity=".5" d="M0 916h1200M0 966h1200"/>
+  <circle cx="1096" cy="414" r="26" fill="#9a6641"/>
+  <path fill="#e3c18f" d="M1086 411h20v7h-20zM1093 404h7v21h-7z"/>
+</svg>
