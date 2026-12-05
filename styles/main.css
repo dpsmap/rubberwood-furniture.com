@@ -293,10 +293,11 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   .contact-block--centres address + address { margin-top: 8px; }
   .copyright { padding-top: 11px; }
 }
-.site-footer > p:last-of-type {
-  font-size: 12px;
-}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
+}
+.site-footer > p:last-of-type {
+  font-size: 12px;
 }
