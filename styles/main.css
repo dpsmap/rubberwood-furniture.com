@@ -265,15 +265,6 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   .back-top { grid-column: 2; grid-row: 1; }
 }
 
-.developer {
-    font-size: 10px;
-    color: #888;
-    text-align: center;
-}
-
-
-
-
 @media (max-width: 480px) {
   .topline__inner { justify-content: center; }
   .topline__inner > span { font-size: 8px; text-align: center; }
@@ -301,6 +292,11 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   .contact-block--centres .contact-label { grid-column: 1; }
   .contact-block--centres address + address { margin-top: 8px; }
   .copyright { padding-top: 11px; }
+}
+.developer {
+    font-size: 9px;
+    color: #888;
+    text-align: center;
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
