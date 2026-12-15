@@ -316,13 +316,13 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
 .back-to-top {
   text-decoration: none;
   color: #4b7a47;
-  font-size: 14px;
+  font-size: 10px;
   white-space: nowrap;
 }
 
 .footer-bottom {
   padding-top: 16px;
-  font-size: 14px;
+  font-size: 10px;
   color: #6b7269;
   text-align: left;
 }
