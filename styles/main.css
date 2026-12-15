@@ -298,6 +298,19 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
-.site-footer > p:last-of-type {
-  font-size: 10px;
+/* Footer container (အပေါ်က စာနှစ်ကြောင်းနဲ့ တူညီတဲ့ container ထဲမှာ ထည့်ထားပါ) */
+.footer {
+  max-width: 1200px; /* အပေါ်က စာကြောင်းများနှင့် တူညီသော width ထားပါ */
+  margin: 0 auto;
+  padding: 20px 24px; /* ဘေးထောင့်ကပ်မနေစေရန် padding ထည့်ပါ */
+}
+
+/* "Developed By..." စာသားအတွက် */
+.developed-by {
+  position: static; /* fixed သို့မဟုတ် absolute ဖြစ်နေခဲ့ရင် ပုံမှန် flow ထဲ ပြန်ထည့်ပါ */
+  font-size: 0.9rem; /* လိုအပ်သလို ကြီး/သေး ချိန်ပါ (ဥပမာ 14px သို့မဟုတ် 1rem) */
+  line-height: 1.5;
+  color: inherit; /* အပေါ်က စာသားအရောင်နှင့် တူညီစေလိုလျှင် */
+  margin-top: 8px; /* © 2026... စာကြောင်းအောက်နည်းနည်းခွာရန် */
+  text-align: left;
 }
