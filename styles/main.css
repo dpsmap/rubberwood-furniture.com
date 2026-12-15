@@ -308,7 +308,7 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
 /* "Developed By..." စာသားအတွက် */
 .developed-by {
   position: static; /* fixed သို့မဟုတ် absolute ဖြစ်နေခဲ့ရင် ပုံမှန် flow ထဲ ပြန်ထည့်ပါ */
-  font-size: 0.9rem; /* လိုအပ်သလို ကြီး/သေး ချိန်ပါ (ဥပမာ 14px သို့မဟုတ် 1rem) */
+  font-size: 8px; /* လိုအပ်သလို ကြီး/သေး ချိန်ပါ (ဥပမာ 14px သို့မဟုတ် 1rem) */
   line-height: 1.5;
   color: inherit; /* အပေါ်က စာသားအရောင်နှင့် တူညီစေလိုလျှင် */
   margin-top: 8px; /* © 2026... စာကြောင်းအောက်နည်းနည်းခွာရန် */
