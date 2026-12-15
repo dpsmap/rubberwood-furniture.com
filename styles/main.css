@@ -328,3 +328,10 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   color: #6b7269;
   text-align: left;
 }
+
+footer p,
+footer a,
+.footer-box p,
+.footer-box a {
+  font-size: 10px !important;
+}
