@@ -299,18 +299,30 @@ h1 em, h2 em { color: var(--wood); font-weight: 500; }
   .reveal { opacity: 1; transform: none; }
 }
 /* Footer container (အပေါ်က စာနှစ်ကြောင်းနဲ့ တူညီတဲ့ container ထဲမှာ ထည့်ထားပါ) */
-.footer {
-  max-width: 1200px; /* အပေါ်က စာကြောင်းများနှင့် တူညီသော width ထားပါ */
+.footer-box {
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 20px 24px; /* ဘေးထောင့်ကပ်မနေစေရန် padding ထည့်ပါ */
+  padding: 24px 20px;
 }
 
-/* "Developed By..." စာသားအတွက် */
-.developed-by {
-  width: 100%;               /* အကျယ်အပြည့်ယူမှ အလယ်တည့်တည့်ရောက်ပါမည် */
-  text-align: center;        /* စာသားကို အလယ်ပို့ရန် */
-  font-size: 12px;           /* စာလုံးသေးစေရန် (12px သို့မဟုတ် 13px ထားနိုင်ပါသည်) */
-  margin-top: 20px;          /* အပေါ်စာကြောင်းနှင့် နည်းနည်းခွာရန် */
-  padding-bottom: 16px;      /* အောက်ခြေနှင့် ကပ်မနေစေရန် */
-  opacity: 0.8;              /* အရောင်ကို အပေါ်စာသားထက် အနည်းငယ်ဖျော့ချင်ရင် သုံးပါ */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dce5d5;
+}
+
+.back-to-top {
+  text-decoration: none;
+  color: #4b7a47;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-bottom {
+  padding-top: 16px;
+  font-size: 14px;
+  color: #6b7269;
+  text-align: left;
 }
